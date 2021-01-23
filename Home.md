@@ -1,4 +1,4 @@
 Welcome to the wiki-treasure-hunt wiki!
 
 
-[ADRs][Architectural-Design-Records]
+[ADRs](Architectural-Design-Records)
