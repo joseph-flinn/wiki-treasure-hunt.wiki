@@ -1,0 +1,1 @@
+ADRs are used to capture important architectural decisions made along with the context it was made and consequences of the decision (see GitHub's ADR Documentation for more information).
